@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T11:52:24.065Z",
+  "updatedAt": "2026-12-06T20:29:25.363Z",
   "scope": "First page of up to 100 recent public rescue notices; not nationwide totals or owner-submitted missing reports.",
   "items": [
     {
@@ -715,6 +715,15 @@
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612051612701.jpg"
     },
     {
+      "notice": "강원-양양-2026-00094",
+      "kind": "[개] 치와와",
+      "region": "강원특별자치도 양양군",
+      "foundDate": "2026-12-04",
+      "age": "2019(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612051112795[1].jpg"
+    },
+    {
       "notice": "경남-밀양-2026-00724",
       "kind": "[개] 시바",
       "region": "경상남도 밀양시",
@@ -747,7 +756,7 @@
       "region": "충청북도 괴산군",
       "foundDate": "2026-12-04",
       "age": "2026(60일미만)(년생)",
-      "status": "보호중",
+      "status": "종료(자연사)",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612061512333.jpg"
     },
     {
@@ -893,15 +902,6 @@
       "age": "2025(년생)",
       "status": "보호중",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20261205101217.jpg"
-    },
-    {
-      "notice": "충남-청양-2026-00089",
-      "kind": "[개] 웰시 코기 카디건",
-      "region": "충청남도 청양군",
-      "foundDate": "2026-12-04",
-      "age": "2024(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612051512534[1].jpg"
     }
   ]
 }
