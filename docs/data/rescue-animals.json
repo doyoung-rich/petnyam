@@ -1,8 +1,134 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T09:34:49.307Z",
+  "updatedAt": "2026-12-18T17:47:45.735Z",
   "scope": "First page of up to 100 recent public rescue notices; not nationwide totals or owner-submitted missing reports.",
   "items": [
+    {
+      "notice": "인천-강화-2026-00661",
+      "kind": "[개] 라브라도 리트리버",
+      "region": "인천광역시 강화군",
+      "foundDate": "2026-12-18",
+      "age": "2020(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181612830.jpg"
+    },
+    {
+      "notice": "광주-해남-2026-00155",
+      "kind": "[개] 말티즈",
+      "region": "전남광주통합특별시 해남군",
+      "foundDate": "2026-12-18",
+      "age": "2021(년생)",
+      "status": "종료(반환)",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181812396.jpg"
+    },
+    {
+      "notice": "광주-해남-2026-00154",
+      "kind": "[개] 믹스견",
+      "region": "전남광주통합특별시 해남군",
+      "foundDate": "2026-12-18",
+      "age": "2026(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181612891[1].jpg"
+    },
+    {
+      "notice": "광주-해남-2026-00153",
+      "kind": "[개] 믹스견",
+      "region": "전남광주통합특별시 해남군",
+      "foundDate": "2026-12-18",
+      "age": "2026(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181612246[1].jpg"
+    },
+    {
+      "notice": "광주-해남-2026-00152",
+      "kind": "[개] 믹스견",
+      "region": "전남광주통합특별시 해남군",
+      "foundDate": "2026-12-18",
+      "age": "2024(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181112870.jpg"
+    },
+    {
+      "notice": "광주-해남-2026-00151",
+      "kind": "[개] 믹스견",
+      "region": "전남광주통합특별시 해남군",
+      "foundDate": "2026-12-18",
+      "age": "2024(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181112283.jpg"
+    },
+    {
+      "notice": "광주-해남-2026-00150",
+      "kind": "[개] 믹스견",
+      "region": "전남광주통합특별시 해남군",
+      "foundDate": "2026-12-18",
+      "age": "2024(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181112587.jpg"
+    },
+    {
+      "notice": "세종-세종-2026-00416",
+      "kind": "[개] 믹스견",
+      "region": "세종특별자치시",
+      "foundDate": "2026-12-18",
+      "age": "2023(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182312615.jpeg"
+    },
+    {
+      "notice": "세종-세종-2026-00415",
+      "kind": "[고양이] 한국 고양이",
+      "region": "세종특별자치시",
+      "foundDate": "2026-12-18",
+      "age": "2025(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20261218231292.jpeg"
+    },
+    {
+      "notice": "세종-세종-2026-00414",
+      "kind": "[개] 믹스견",
+      "region": "세종특별자치시",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182312882.jpeg"
+    },
+    {
+      "notice": "세종-세종-2026-00413",
+      "kind": "[개] 믹스견",
+      "region": "세종특별자치시",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182312360.jpeg"
+    },
+    {
+      "notice": "세종-세종-2026-00412",
+      "kind": "[개] 믹스견",
+      "region": "세종특별자치시",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182312830.jpeg"
+    },
+    {
+      "notice": "세종-세종-2026-00411",
+      "kind": "[개] 믹스견",
+      "region": "세종특별자치시",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182312186.jpeg"
+    },
+    {
+      "notice": "세종-세종-2026-00410",
+      "kind": "[개] 믹스견",
+      "region": "세종특별자치시",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182312695.jpeg"
+    },
     {
       "notice": "제주-제주-2026-02980",
       "kind": "[고양이] 한국 고양이",
@@ -243,7 +369,7 @@
       "region": "전북특별자치도 전주시",
       "foundDate": "2026-12-18",
       "age": "2026(년생)",
-      "status": "보호중",
+      "status": "종료(반환)",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181712510.jpg"
     },
     {
@@ -409,12 +535,21 @@
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181512401.jpeg"
     },
     {
+      "notice": "강원-원주-2026-00636",
+      "kind": "[고양이] 한국 고양이",
+      "region": "강원특별자치도 원주시",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181712258.jpg"
+    },
+    {
       "notice": "강원-원주-2026-00635",
       "kind": "[개] 보더 콜리",
       "region": "강원특별자치도 원주시",
       "foundDate": "2026-12-18",
       "age": "2020(년생)",
-      "status": "보호중",
+      "status": "종료(반환)",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012414.jpeg"
     },
     {
@@ -470,6 +605,105 @@
       "age": "2016(년생)",
       "status": "보호중",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181612767.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00532",
+      "kind": "[개] 믹스견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2023(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112100.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00531",
+      "kind": "[개] 진도견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2022(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112124.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00530",
+      "kind": "[개] 풍산견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2022(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112146.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00529",
+      "kind": "[개] 믹스견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2023(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112975.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00528",
+      "kind": "[개] 믹스견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2019(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112960.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00527",
+      "kind": "[개] 알라스칸 말라뮤트",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2022(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112565.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00526",
+      "kind": "[개] 믹스견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2024(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112650.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00525",
+      "kind": "[개] 믹스견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2026(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612182112361.jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00524",
+      "kind": "[개] 믹스견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2023(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20261218191283[1].jpg"
+    },
+    {
+      "notice": "경기-이천-2026-00523",
+      "kind": "[개] 믹스견",
+      "region": "경기도 이천시",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20261218191237.jpg"
+    },
+    {
+      "notice": "경기-용인-2026-00473",
+      "kind": "[고양이] 브리티시 쇼트헤어",
+      "region": "경기도 용인시",
+      "foundDate": "2026-12-18",
+      "age": "2021(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181812219.jpg"
     },
     {
       "notice": "경기-시흥-2026-00462",
@@ -625,6 +859,24 @@
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181112926.jpg"
     },
     {
+      "notice": "인천-강화-2026-00660",
+      "kind": "[고양이] 한국 고양이",
+      "region": "인천광역시 강화군",
+      "foundDate": "2026-12-18",
+      "age": "2026(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181812458[1].jpg"
+    },
+    {
+      "notice": "인천-강화-2026-00659",
+      "kind": "[기타축종] 닭",
+      "region": "인천광역시 강화군",
+      "foundDate": "2026-12-18",
+      "age": "2026(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181812132.jpg"
+    },
+    {
       "notice": "인천-부평-2026-00516",
       "kind": "[개] 재패니즈 스피츠",
       "region": "인천광역시 부평구",
@@ -650,258 +902,6 @@
       "age": "2021(년생)",
       "status": "보호중",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181612382[1].jpg"
-    },
-    {
-      "notice": "인천-남동-2026-00542",
-      "kind": "[개] 포메라니안",
-      "region": "인천광역시 남동구",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412414.jpg"
-    },
-    {
-      "notice": "인천-남동-2026-00541",
-      "kind": "[개] 잭 러셀 테리어",
-      "region": "인천광역시 남동구",
-      "foundDate": "2026-12-18",
-      "age": "2026(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181312546.jpg"
-    },
-    {
-      "notice": "대구-달성-2026-00560",
-      "kind": "[고양이] 한국 고양이",
-      "region": "대구광역시 달성군",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412531[1].jpg"
-    },
-    {
-      "notice": "대구-수성-2026-00617",
-      "kind": "[개] 말티즈",
-      "region": "대구광역시 수성구",
-      "foundDate": "2026-12-18",
-      "age": "2016(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181512568.jpg"
-    },
-    {
-      "notice": "부산-강서-2026-00490",
-      "kind": "[개] 믹스견",
-      "region": "부산광역시 강서구",
-      "foundDate": "2026-12-18",
-      "age": "2020(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012439.jpg"
-    },
-    {
-      "notice": "부산-강서-2026-00489",
-      "kind": "[개] 믹스견",
-      "region": "부산광역시 강서구",
-      "foundDate": "2026-12-18",
-      "age": "2021(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012151.jpg"
-    },
-    {
-      "notice": "부산-영도-2026-00176",
-      "kind": "[고양이] 한국 고양이",
-      "region": "부산광역시 영도구",
-      "foundDate": "2026-12-18",
-      "age": "2026(60일미만)(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012803.jpeg"
-    },
-    {
-      "notice": "부산-영도-2026-00175",
-      "kind": "[고양이] 한국 고양이",
-      "region": "부산광역시 영도구",
-      "foundDate": "2026-12-18",
-      "age": "2026(60일미만)(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012100.jpeg"
-    },
-    {
-      "notice": "부산-영도-2026-00174",
-      "kind": "[고양이] 한국 고양이",
-      "region": "부산광역시 영도구",
-      "foundDate": "2026-12-18",
-      "age": "2026(60일미만)(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012763.jpeg"
-    },
-    {
-      "notice": "광주-영광-2026-00182",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영광군",
-      "foundDate": "2026-12-18",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181712488.jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00113",
-      "kind": "[기타축종] 돼지",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412926.jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00112",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20261218141223[1].jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00111",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "종료(반환)",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412558[1].jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00110",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412861.jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00109",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412608.jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00108",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2024(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412389[1].jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00107",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2024(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412170[1].jpg"
-    },
-    {
-      "notice": "광주-무안-2026-00106",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 무안군",
-      "foundDate": "2026-12-18",
-      "age": "2025(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181412331[1].jpg"
-    },
-    {
-      "notice": "광주-영암-2026-00219",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2022(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012424.png"
-    },
-    {
-      "notice": "광주-영암-2026-00218",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2021(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012507.png"
-    },
-    {
-      "notice": "광주-영암-2026-00217",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012522.png"
-    },
-    {
-      "notice": "광주-영암-2026-00216",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012944.png"
-    },
-    {
-      "notice": "광주-영암-2026-00215",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181012112.png"
-    },
-    {
-      "notice": "광주-영암-2026-00214",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2021(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612180912933.png"
-    },
-    {
-      "notice": "광주-영암-2026-00213",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2024(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612180912115.png"
-    },
-    {
-      "notice": "광주-영암-2026-00212",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612180912691.png"
-    },
-    {
-      "notice": "광주-영암-2026-00211",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612180912116.png"
-    },
-    {
-      "notice": "광주-영암-2026-00210",
-      "kind": "[개] 믹스견",
-      "region": "전남광주통합특별시 영암군",
-      "foundDate": "2026-12-18",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20261218091244.png"
     }
   ]
 }
