@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:12:33.384Z",
+  "updatedAt": "2026-12-20T17:20:19.393Z",
   "scope": "First page of up to 100 recent public rescue notices; not nationwide totals or owner-submitted missing reports.",
   "items": [
     {
@@ -83,6 +83,15 @@
       "age": "2023(년생)",
       "status": "보호중",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612201212836.jpg"
+    },
+    {
+      "notice": "전북-전주-2026-01199",
+      "kind": "[고양이] 브리티시 쇼트헤어",
+      "region": "전북특별자치도 전주시",
+      "foundDate": "2026-12-20",
+      "age": "2024(년생)",
+      "status": "종료(반환)",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612202112192.jpg"
     },
     {
       "notice": "충남-당진-2026-00593",
@@ -191,6 +200,15 @@
       "age": "2023(년생)",
       "status": "종료(반환)",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612201212706.jpg"
+    },
+    {
+      "notice": "인천-연수-2026-00183",
+      "kind": "[고양이] 한국 고양이",
+      "region": "인천광역시 연수구",
+      "foundDate": "2026-12-19",
+      "age": "2025(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612191412300.jpg"
     },
     {
       "notice": "경남-창원1-2026-00919",
@@ -884,24 +902,6 @@
       "age": "2022(년생)",
       "status": "보호중",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612191612125.jpg"
-    },
-    {
-      "notice": "인천-강화-2026-00661",
-      "kind": "[개] 라브라도 리트리버",
-      "region": "인천광역시 강화군",
-      "foundDate": "2026-12-18",
-      "age": "2020(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181612830.jpg"
-    },
-    {
-      "notice": "인천-미추홀-2026-00373",
-      "kind": "[개] 진도견",
-      "region": "인천광역시 미추홀구",
-      "foundDate": "2026-12-18",
-      "age": "2026(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612181912667.jpg"
     }
   ]
 }
