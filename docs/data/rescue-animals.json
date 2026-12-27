@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:19:08.591Z",
+  "updatedAt": "2026-12-27T19:50:19.395Z",
   "scope": "First page of up to 100 recent public rescue notices; not nationwide totals or owner-submitted missing reports.",
   "items": [
+    {
+      "notice": "광주-해남-2026-00163",
+      "kind": "[개] 셰퍼드",
+      "region": "전남광주통합특별시 해남군",
+      "foundDate": "2026-12-27",
+      "age": "2023(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612271512236.jpg"
+    },
     {
       "notice": "경남-창원1-2026-00934",
       "kind": "[개] 믹스견",
@@ -893,15 +902,6 @@
       "age": "2026(60일미만)(년생)",
       "status": "보호중",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612251612911.jpg"
-    },
-    {
-      "notice": "충남-천안-2026-00754",
-      "kind": "[개] 비숑 프리제",
-      "region": "충청남도 천안시",
-      "foundDate": "2026-12-25",
-      "age": "2021(년생)",
-      "status": "종료(반환)",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612251112655.jpg"
     }
   ]
 }
