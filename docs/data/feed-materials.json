@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:45:01.399Z",
+  "updatedAt": "2026-12-27T23:12:58.781Z",
   "source": "농촌진흥청 농사로 · 반려동물 집밥원료",
   "sourceUrl": "https://www.data.go.kr/data/15059270/openapi.do",
   "scope": "Raw ingredient composition, not commercial feed products, safety certification or a feeding prescription. Values retained as provided; blanks are not zero.",
@@ -4542,24 +4542,6 @@
       "ptssQy": "0.76"
     },
     {
-      "feedSeqNo": "1395",
-      "feedNm": "알팔파 어린잎(건조분말)",
-      "feedClCodeNm": "농산물 > 기타",
-      "upperFeedClCode": "402001",
-      "originNm": "NIAS",
-      "dryMatter": "91.66",
-      "mitrQy": "8.34",
-      "protQy": "41.89",
-      "fatQy": "1.77",
-      "crbQy": "",
-      "crfbQy": "11.05",
-      "ashsQy": "12.18",
-      "clciQy": "0.73",
-      "phphQy": "0.9",
-      "naQy": "",
-      "ptssQy": ""
-    },
-    {
       "feedSeqNo": "1220",
       "feedNm": "양, 간",
       "feedClCodeNm": "부산물 > 양",
@@ -4702,6 +4684,24 @@
       "phphQy": "0.106",
       "naQy": "0.005",
       "ptssQy": "0.382"
+    },
+    {
+      "feedSeqNo": "1395",
+      "feedNm": "어린 알팔파(14일, 건조분말)",
+      "feedClCodeNm": "농산물 > 기타",
+      "upperFeedClCode": "402001",
+      "originNm": "NIAS",
+      "dryMatter": "91.66",
+      "mitrQy": "8.34",
+      "protQy": "41.89",
+      "fatQy": "1.77",
+      "crbQy": "",
+      "crfbQy": "11.05",
+      "ashsQy": "12.18",
+      "clciQy": "0.73",
+      "phphQy": "0.9",
+      "naQy": "",
+      "ptssQy": ""
     },
     {
       "feedSeqNo": "1227",
