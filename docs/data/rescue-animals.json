@@ -1,8 +1,116 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T23:40:52.301Z",
+  "updatedAt": "2027-01-01T06:51:28.155Z",
   "scope": "First page of up to 100 recent public rescue notices; not nationwide totals or owner-submitted missing reports.",
   "items": [
+    {
+      "notice": "경남-창원1-2027-00002",
+      "kind": "[개] 믹스견",
+      "region": "경상남도 창원시 의창성산구",
+      "foundDate": "2027-01-01",
+      "age": "2021(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011401787.jpg"
+    },
+    {
+      "notice": "경남-창원1-2027-00001",
+      "kind": "[개] 믹스견",
+      "region": "경상남도 창원시 의창성산구",
+      "foundDate": "2027-01-01",
+      "age": "2026(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011301281.jpg"
+    },
+    {
+      "notice": "충남-천안-2027-00001",
+      "kind": "[고양이] 스핑크스",
+      "region": "충청남도 천안시",
+      "foundDate": "2027-01-01",
+      "age": "2022(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701010901431.jpg"
+    },
+    {
+      "notice": "충북-충주-2027-00001",
+      "kind": "[개] 프렌치 불독",
+      "region": "충청북도 충주시",
+      "foundDate": "2027-01-01",
+      "age": "2016(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011101860.jpg"
+    },
+    {
+      "notice": "경기-남양주-2027-00003",
+      "kind": "[고양이] 한국 고양이",
+      "region": "경기도 남양주시",
+      "foundDate": "2027-01-01",
+      "age": "2027(60일미만)(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011401937.png"
+    },
+    {
+      "notice": "경기-남양주-2027-00002",
+      "kind": "[개] 진도견",
+      "region": "경기도 남양주시",
+      "foundDate": "2027-01-01",
+      "age": "2021(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011401209.png"
+    },
+    {
+      "notice": "경기-남양주-2027-00001",
+      "kind": "[개] 비숑 프리제",
+      "region": "경기도 남양주시",
+      "foundDate": "2027-01-01",
+      "age": "2024(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20270101140143.png"
+    },
+    {
+      "notice": "광주-나주-2027-00003",
+      "kind": "[개] 믹스견",
+      "region": "전남광주통합특별시 나주시",
+      "foundDate": "2027-01-01",
+      "age": "2023(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011101748.jpg"
+    },
+    {
+      "notice": "광주-나주-2027-00002",
+      "kind": "[개] 믹스견",
+      "region": "전남광주통합특별시 나주시",
+      "foundDate": "2027-01-01",
+      "age": "2022(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011101386.jpg"
+    },
+    {
+      "notice": "경남-밀양-2027-00002",
+      "kind": "[개] 믹스견",
+      "region": "경상남도 밀양시",
+      "foundDate": "2026-12-31",
+      "age": "2025(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011101914.jpg"
+    },
+    {
+      "notice": "경남-밀양-2027-00001",
+      "kind": "[개] 믹스견",
+      "region": "경상남도 밀양시",
+      "foundDate": "2026-12-31",
+      "age": "2020(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011101758.jpg"
+    },
+    {
+      "notice": "광주-나주-2027-00001",
+      "kind": "[개] 시츄",
+      "region": "전남광주통합특별시 나주시",
+      "foundDate": "2026-12-31",
+      "age": "2022(년생)",
+      "status": "보호중",
+      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202701011101650.jpg"
+    },
     {
       "notice": "제주-제주-2026-03082",
       "kind": "[개] 믹스견",
@@ -405,7 +513,7 @@
       "region": "경상북도 경주시",
       "foundDate": "2026-12-31",
       "age": "2023(년생)",
-      "status": "보호중",
+      "status": "종료(반환)",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311112798.png"
     },
     {
@@ -794,114 +902,6 @@
       "age": "2023(년생)",
       "status": "보호중",
       "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311712160.jpeg"
-    },
-    {
-      "notice": "충북-청주-2026-01041",
-      "kind": "[개] 믹스견",
-      "region": "충청북도 청주시",
-      "foundDate": "2026-12-31",
-      "age": "2022(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/20261231171247.jpeg"
-    },
-    {
-      "notice": "충북-청주-2026-01040",
-      "kind": "[개] 믹스견",
-      "region": "충청북도 청주시",
-      "foundDate": "2026-12-31",
-      "age": "2021(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311712912.jpeg"
-    },
-    {
-      "notice": "충북-음성-2026-00511",
-      "kind": "[개] 믹스견",
-      "region": "충청북도 음성군",
-      "foundDate": "2026-12-31",
-      "age": "2023(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311712372.jpg"
-    },
-    {
-      "notice": "충북-음성-2026-00510",
-      "kind": "[고양이] 한국 고양이",
-      "region": "충청북도 음성군",
-      "foundDate": "2026-12-31",
-      "age": "2026(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311712468.jpg"
-    },
-    {
-      "notice": "충북-제천-2026-00154",
-      "kind": "[개] 믹스견",
-      "region": "충청북도 제천시",
-      "foundDate": "2026-12-31",
-      "age": "2021(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311612812.jpg"
-    },
-    {
-      "notice": "강원-삼척-2026-00179",
-      "kind": "[개] 셔틀랜드 쉽독",
-      "region": "강원특별자치도 삼척시",
-      "foundDate": "2026-12-31",
-      "age": "2026(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311012554.jpg"
-    },
-    {
-      "notice": "강원-강릉-2026-00424",
-      "kind": "[개] 믹스견",
-      "region": "강원특별자치도 강릉시",
-      "foundDate": "2026-12-31",
-      "age": "2026(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311212544.jpg"
-    },
-    {
-      "notice": "강원-원주-2026-00650",
-      "kind": "[개] 믹스견",
-      "region": "강원특별자치도 원주시",
-      "foundDate": "2026-12-31",
-      "age": "2026(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311712572.jpeg"
-    },
-    {
-      "notice": "강원-원주-2026-00649",
-      "kind": "[개] 믹스견",
-      "region": "강원특별자치도 원주시",
-      "foundDate": "2026-12-31",
-      "age": "2026(60일미만)(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311712406.jpeg"
-    },
-    {
-      "notice": "강원-원주-2026-00648",
-      "kind": "[개] 믹스견",
-      "region": "강원특별자치도 원주시",
-      "foundDate": "2026-12-31",
-      "age": "2021(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311712338.jpeg"
-    },
-    {
-      "notice": "강원-원주-2026-00647",
-      "kind": "[개] 믹스견",
-      "region": "강원특별자치도 원주시",
-      "foundDate": "2026-12-31",
-      "age": "2020(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311012737.jpg"
-    },
-    {
-      "notice": "강원-춘천-2026-00413",
-      "kind": "[개] 믹스견",
-      "region": "강원특별자치도 춘천시",
-      "foundDate": "2026-12-31",
-      "age": "2024(년생)",
-      "status": "보호중",
-      "photo": "https://openapi.animal.go.kr/openapi/service/rest/fileDownloadSrvc/files/shelter/2026/12/202612311612899.jpg"
     }
   ]
 }
